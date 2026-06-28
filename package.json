@@ -1,0 +1,26 @@
+{
+  "name": "pilot-node-yarn",
+  "version": "1.0.0",
+  "description": "SCA 검증용 fixture — Node.js + yarn(lockfile-less). BomLens build-prep가 yarn install로 이차 종속성을 복원하는지 검증한다.",
+  "license": "Apache-2.0",
+  "packageManager": "yarn@1.22.22",
+  "dependencies": {
+    "express": "4.18.2",
+    "cors": "2.8.5",
+    "helmet": "7.1.0",
+    "morgan": "1.10.0",
+    "dotenv": "16.3.1",
+    "axios": "1.6.2",
+    "lodash": "4.17.21",
+    "moment": "2.29.4",
+    "winston": "3.11.0",
+    "compression": "1.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "3.0.2",
+    "jest": "29.7.0",
+    "supertest": "6.3.3",
+    "eslint": "8.55.0",
+    "prettier": "3.1.1"
+  }
+}
